@@ -1,20 +1,20 @@
 {
-  "name": "comtool",
-  "package": "COMTool",
-  "version": "1.0.0",
-  "title": "مكتبة comtool للغة APL",
-  "description": "مكتبة COMTool للغة APL. كلمات عربية للغة APL تلف حزمة COMTool.",
-  "entry": "comtool_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "COMTool"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "comtool"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-comtool"
+ "name": "comtool",
+ "package": "COMTool",
+ "version": "1.0.0",
+ "title": "مكتبة comtool للغة APL",
+ "description": "مساعد تصحيح المنفذ التسلسلي بواجهة رسومية بأسماء عربية: فحص التحديثات وتنزيلها.",
+ "entry": "comtool_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "COMTool"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "comtool"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-comtool"
 }
